@@ -2,6 +2,55 @@
 
 > 基于 CentOS 7 的 LNMP 生产环境搭建，配套自动化备份与巡检脚本，实现从部署到运维的全流程覆盖。
 
+## 实验截图
+
+<details>
+<summary>📷 点击展开完整实验截图（28张）</summary>
+
+### 一、安装 Nginx
+![Nginx安装](docs/screenshots/step1.png)
+![Nginx配置](docs/screenshots/step2.png)
+![Nginx启动验证](docs/screenshots/step3.png)
+
+### 二、安装 MySQL
+![MySQL安装](docs/screenshots/step4.png)
+![MySQL密码重置](docs/screenshots/step5.png)
+![MySQL服务启动](docs/screenshots/step6.png)
+![MySQL登录测试](docs/screenshots/step7.png)
+![创建数据库](docs/screenshots/step8.png)
+
+### 三、安装 PHP
+![PHP安装](docs/screenshots/step9.png)
+![PHP-FPM配置](docs/screenshots/step10.png)
+![Nginx对接PHP](docs/screenshots/step11.png)
+![PHP验证](docs/screenshots/step12.png)
+![浏览器访问phpinfo](docs/screenshots/step13.png)
+
+### 四、LNMP环境汇总
+![环境信息](docs/screenshots/step14.png)
+![服务状态](docs/screenshots/step15.png)
+
+### 五、Shell自动化备份
+![备份脚本](docs/screenshots/step16.png)
+![网站备份](docs/screenshots/step17.png)
+![数据库备份](docs/screenshots/step18.png)
+![配置文件备份](docs/screenshots/step19.png)
+![备份测试](docs/screenshots/step20.png)
+![crontab定时任务](docs/screenshots/step21.png)
+
+### 六、服务器巡检脚本
+![巡检脚本](docs/screenshots/step22.png)
+![巡检执行](docs/screenshots/step23.png)
+![巡检报告](docs/screenshots/step24.png)
+![巡检结果](docs/screenshots/step25.png)
+![定时巡检](docs/screenshots/step26.png)
+![快捷方式](docs/screenshots/step27.png)
+![完整巡检输出](docs/screenshots/step28.png)
+
+</details>
+
+---
+
 ## 项目概述
 
 | 模块 | 说明 |
